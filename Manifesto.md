@@ -57,4 +57,3 @@ We should bring that courage to the present. Let us turn astonishing answers int
 15. [G. H. Hardy, Letter to Srinivasa Ramanujan, 26 March 1913](https://www.imsc.res.in/~rao/ramanujan/newnow/hardy2ramletter26.htm)
 16. [Report on a counterexample to the Jacobian conjecture](https://www.ulam.ai/research/jacobian.pdf)
 17. [Vitaly Aksenov et al., Compression is all you need: Modeling Mathematics](https://arxiv.org/abs/2603.20396)
-18. [The Bilibili edition of this article](https://www.bilibili.com/opus/1270214398644846600)
